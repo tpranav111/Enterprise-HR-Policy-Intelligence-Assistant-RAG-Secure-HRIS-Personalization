@@ -1,0 +1,6602 @@
+[
+  {
+    "employee_id": "E80000",
+    "name": "Maya Watson",
+    "pto_balance": 27,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 12
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "IT",
+    "manager_name": "Elijah Parker",
+    "job_title": "Recruiter",
+    "hire_date": "2016-03-19",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80001",
+    "name": "Amelia Cooper",
+    "pto_balance": 31,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 9
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "HR",
+    "manager_name": "Mason Johnson",
+    "job_title": "Senior Analyst",
+    "hire_date": "2017-10-19",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80002",
+    "name": "Elijah Lewis",
+    "pto_balance": 27,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 12
+      },
+      {
+        "type": "Parental Leave",
+        "days": 6
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Operations",
+    "manager_name": "Noah Bennett",
+    "job_title": "Recruiter",
+    "hire_date": "2016-09-07",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80003",
+    "name": "Noah Lewis",
+    "pto_balance": 10,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 4
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Engineering",
+    "manager_name": "Liam Allen",
+    "job_title": "Product Manager",
+    "hire_date": "2024-10-28",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80004",
+    "name": "Riya Nguyen",
+    "pto_balance": 29,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Marketing",
+    "manager_name": "Ava Young",
+    "job_title": "Finance Specialist",
+    "hire_date": "2020-02-16",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80005",
+    "name": "Liam Miller",
+    "pto_balance": 28,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 1
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "Operations",
+    "manager_name": "Ava Parker",
+    "job_title": "Data Analyst",
+    "hire_date": "2022-10-01",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80006",
+    "name": "Maya Young",
+    "pto_balance": 18,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Customer Support",
+    "manager_name": "Amelia Watson",
+    "job_title": "Recruiter",
+    "hire_date": "2016-06-04",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80007",
+    "name": "Jennifer Rivera",
+    "pto_balance": 16,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 12
+      },
+      {
+        "type": "Personal Leave",
+        "days": 1
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Berlin",
+    "department": "IT",
+    "manager_name": "Sophia Watson",
+    "job_title": "Engineering Manager",
+    "hire_date": "2025-08-12",
+    "employment_type": "Contractor"
+  },
+  {
+    "employee_id": "E80008",
+    "name": "Lucas Cooper",
+    "pto_balance": 13,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 0
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Operations",
+    "manager_name": "Sophia Allen",
+    "job_title": "Recruiter",
+    "hire_date": "2020-08-01",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80009",
+    "name": "Olivia Hall",
+    "pto_balance": 16,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 6
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 0
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "Engineering",
+    "manager_name": "Emma Miller",
+    "job_title": "HR Generalist",
+    "hire_date": "2019-11-15",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80010",
+    "name": "Ava Watson",
+    "pto_balance": 18,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 3
+      },
+      {
+        "type": "Sick Leave",
+        "days": 6
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 3
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Engineering",
+    "manager_name": "Jennifer Hall",
+    "job_title": "Recruiter",
+    "hire_date": "2025-06-30",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80011",
+    "name": "Ethan Singh",
+    "pto_balance": 26,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 1
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "Operations",
+    "manager_name": "Maya Clark",
+    "job_title": "Software Engineer",
+    "hire_date": "2017-03-20",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80012",
+    "name": "Lucas Cooper",
+    "pto_balance": 25,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 6
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "Finance",
+    "manager_name": "Mason Lopez",
+    "job_title": "Engineering Manager",
+    "hire_date": "2019-07-04",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80013",
+    "name": "Emma Patel",
+    "pto_balance": 21,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 2
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Sales",
+    "manager_name": "Benjamin Singh",
+    "job_title": "Senior Analyst",
+    "hire_date": "2021-05-27",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80014",
+    "name": "Lucas Parker",
+    "pto_balance": 10,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 2
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 0
+      }
+    ],
+    "employment_status": "On Leave",
+    "location": "Austin",
+    "department": "Sales",
+    "manager_name": "Aria Watson",
+    "job_title": "Finance Specialist",
+    "hire_date": "2024-02-08",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80015",
+    "name": "Michael Parker",
+    "pto_balance": 34,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 12
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Singapore",
+    "department": "Operations",
+    "manager_name": "Amelia Lewis",
+    "job_title": "Recruiter",
+    "hire_date": "2016-10-15",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80016",
+    "name": "Elijah Mccall",
+    "pto_balance": 34,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Legal",
+    "manager_name": "Lucas Patel",
+    "job_title": "Recruiter",
+    "hire_date": "2024-11-24",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80017",
+    "name": "Benjamin Watson",
+    "pto_balance": 14,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 0
+      },
+      {
+        "type": "Personal Leave",
+        "days": 4
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Marketing",
+    "manager_name": "Riya Watson",
+    "job_title": "Finance Specialist",
+    "hire_date": "2021-08-04",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80018",
+    "name": "Ethan Lopez",
+    "pto_balance": 27,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 12
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "Marketing",
+    "manager_name": "Daniel Patel",
+    "job_title": "HR Generalist",
+    "hire_date": "2024-11-15",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80019",
+    "name": "Aria Miller",
+    "pto_balance": 18,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 3
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "Finance",
+    "manager_name": "Daniel Johnson",
+    "job_title": "People Operations Partner",
+    "hire_date": "2018-05-24",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80020",
+    "name": "Lucas Singh",
+    "pto_balance": 38,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Bengaluru",
+    "department": "Customer Support",
+    "manager_name": "Olivia Singh",
+    "job_title": "Senior Analyst",
+    "hire_date": "2025-06-09",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80021",
+    "name": "Daniel Lewis",
+    "pto_balance": 14,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 1
+      },
+      {
+        "type": "Parental Leave",
+        "days": 6
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "HR",
+    "manager_name": "Maya Young",
+    "job_title": "Support Lead",
+    "hire_date": "2020-05-29",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80022",
+    "name": "Michael Parker",
+    "pto_balance": 33,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 9
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 7
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Engineering",
+    "manager_name": "Benjamin Parker",
+    "job_title": "Senior Analyst",
+    "hire_date": "2019-03-22",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80023",
+    "name": "Noah Hall",
+    "pto_balance": 32,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 3
+      },
+      {
+        "type": "Personal Leave",
+        "days": 7
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Finance",
+    "manager_name": "Ethan Mccall",
+    "job_title": "Senior Analyst",
+    "hire_date": "2018-12-21",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80024",
+    "name": "Olivia Mccall",
+    "pto_balance": 14,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 8
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "Marketing",
+    "manager_name": "Liam Harris",
+    "job_title": "Product Manager",
+    "hire_date": "2016-08-29",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80025",
+    "name": "Lucas Allen",
+    "pto_balance": 16,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "Operations",
+    "manager_name": "Ava Lopez",
+    "job_title": "Senior Analyst",
+    "hire_date": "2019-05-30",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80026",
+    "name": "Emma Singh",
+    "pto_balance": 39,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 9
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 12
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Finance",
+    "manager_name": "Olivia Rivera",
+    "job_title": "Product Manager",
+    "hire_date": "2024-12-19",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80027",
+    "name": "Priya Watson",
+    "pto_balance": 37,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 10
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "IT",
+    "manager_name": "Amelia Parker",
+    "job_title": "Software Engineer",
+    "hire_date": "2021-11-10",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80028",
+    "name": "Olivia Lopez",
+    "pto_balance": 18,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 2
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 0
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "IT",
+    "manager_name": "Liam Lopez",
+    "job_title": "Software Engineer",
+    "hire_date": "2023-01-20",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80029",
+    "name": "Mason Clark",
+    "pto_balance": 37,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 8
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "Legal",
+    "manager_name": "Priya Adams",
+    "job_title": "Senior Analyst",
+    "hire_date": "2020-05-22",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80030",
+    "name": "Liam Harris",
+    "pto_balance": 18,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Legal",
+    "manager_name": "Liam Hall",
+    "job_title": "Support Lead",
+    "hire_date": "2020-10-28",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80031",
+    "name": "Priya Adams",
+    "pto_balance": 25,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Bengaluru",
+    "department": "Customer Support",
+    "manager_name": "Jennifer Watson",
+    "job_title": "Senior Analyst",
+    "hire_date": "2016-04-27",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80032",
+    "name": "Sophia Hall",
+    "pto_balance": 10,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 0
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "IT",
+    "manager_name": "Daniel Bennett",
+    "job_title": "Senior Analyst",
+    "hire_date": "2023-03-23",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80033",
+    "name": "Noah Adams",
+    "pto_balance": 33,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 12
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 12
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "Customer Support",
+    "manager_name": "Liam Harris",
+    "job_title": "Engineering Manager",
+    "hire_date": "2020-01-14",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80034",
+    "name": "Charlotte Nguyen",
+    "pto_balance": 17,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 4
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 7
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "San Francisco",
+    "department": "Operations",
+    "manager_name": "Amelia Parker",
+    "job_title": "People Operations Partner",
+    "hire_date": "2018-06-27",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80035",
+    "name": "Amelia Lopez",
+    "pto_balance": 26,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 4
+      },
+      {
+        "type": "Parental Leave",
+        "days": 7
+      }
+    ],
+    "employment_status": "On Leave",
+    "location": "London",
+    "department": "Sales",
+    "manager_name": "Liam Allen",
+    "job_title": "Support Lead",
+    "hire_date": "2021-09-24",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80036",
+    "name": "Sophia Cooper",
+    "pto_balance": 38,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 12
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 7
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "Engineering",
+    "manager_name": "Jennifer Nguyen",
+    "job_title": "Finance Specialist",
+    "hire_date": "2018-02-18",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80037",
+    "name": "Charlotte Allen",
+    "pto_balance": 26,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 9
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Bengaluru",
+    "department": "Engineering",
+    "manager_name": "Sophia Clark",
+    "job_title": "Support Lead",
+    "hire_date": "2019-07-06",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80038",
+    "name": "Charlotte Nguyen",
+    "pto_balance": 31,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 0
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "HR",
+    "manager_name": "Riya Rivera",
+    "job_title": "Finance Specialist",
+    "hire_date": "2017-08-28",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80039",
+    "name": "Sophia Singh",
+    "pto_balance": 23,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 12
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "Customer Support",
+    "manager_name": "Ava Nguyen",
+    "job_title": "Senior Analyst",
+    "hire_date": "2020-04-11",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80040",
+    "name": "Charlotte Adams",
+    "pto_balance": 33,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Marketing",
+    "manager_name": "Elijah Watson",
+    "job_title": "Engineering Manager",
+    "hire_date": "2025-03-14",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80041",
+    "name": "Liam Johnson",
+    "pto_balance": 29,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 1
+      },
+      {
+        "type": "Parental Leave",
+        "days": 12
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Bengaluru",
+    "department": "Sales",
+    "manager_name": "Ethan Singh",
+    "job_title": "Software Engineer",
+    "hire_date": "2020-06-05",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80042",
+    "name": "Aria Young",
+    "pto_balance": 38,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "On Leave",
+    "location": "London",
+    "department": "Marketing",
+    "manager_name": "Aria Mccall",
+    "job_title": "People Operations Partner",
+    "hire_date": "2025-03-11",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80043",
+    "name": "Michael Watson",
+    "pto_balance": 18,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 2
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "Operations",
+    "manager_name": "Priya Miller",
+    "job_title": "Support Lead",
+    "hire_date": "2017-10-20",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80044",
+    "name": "Mason Rivera",
+    "pto_balance": 31,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "Marketing",
+    "manager_name": "Emma Parker",
+    "job_title": "Senior Analyst",
+    "hire_date": "2019-03-22",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80045",
+    "name": "Liam Cooper",
+    "pto_balance": 24,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "Marketing",
+    "manager_name": "Lucas Miller",
+    "job_title": "Software Engineer",
+    "hire_date": "2020-05-17",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80046",
+    "name": "Ava Bennett",
+    "pto_balance": 25,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Legal",
+    "manager_name": "Maya Bennett",
+    "job_title": "Recruiter",
+    "hire_date": "2020-10-14",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80047",
+    "name": "Sophia Mccall",
+    "pto_balance": 13,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "Marketing",
+    "manager_name": "Benjamin Allen",
+    "job_title": "Data Analyst",
+    "hire_date": "2025-06-01",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80048",
+    "name": "Noah Harris",
+    "pto_balance": 30,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "On Leave",
+    "location": "Toronto",
+    "department": "Marketing",
+    "manager_name": "Elijah Harris",
+    "job_title": "Product Manager",
+    "hire_date": "2022-05-17",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80049",
+    "name": "Lucas Lopez",
+    "pto_balance": 31,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 12
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 0
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "Operations",
+    "manager_name": "Riya Nguyen",
+    "job_title": "Recruiter",
+    "hire_date": "2021-09-28",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80050",
+    "name": "Riya Clark",
+    "pto_balance": 18,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 2
+      },
+      {
+        "type": "Parental Leave",
+        "days": 0
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Berlin",
+    "department": "Marketing",
+    "manager_name": "Mason Rivera",
+    "job_title": "People Operations Partner",
+    "hire_date": "2021-05-16",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80051",
+    "name": "Riya Bennett",
+    "pto_balance": 16,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 0
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "Customer Support",
+    "manager_name": "Riya Singh",
+    "job_title": "People Operations Partner",
+    "hire_date": "2025-01-02",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80052",
+    "name": "Michael Allen",
+    "pto_balance": 24,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 3
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Berlin",
+    "department": "Operations",
+    "manager_name": "Liam Rivera",
+    "job_title": "Finance Specialist",
+    "hire_date": "2020-01-11",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80053",
+    "name": "Riya Lewis",
+    "pto_balance": 32,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 12
+      },
+      {
+        "type": "Parental Leave",
+        "days": 7
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "Finance",
+    "manager_name": "Jennifer Hall",
+    "job_title": "Data Analyst",
+    "hire_date": "2016-01-08",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80054",
+    "name": "Charlotte Bennett",
+    "pto_balance": 17,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 4
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "Operations",
+    "manager_name": "Riya Lewis",
+    "job_title": "People Operations Partner",
+    "hire_date": "2017-09-08",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80055",
+    "name": "Olivia Clark",
+    "pto_balance": 19,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "HR",
+    "manager_name": "Olivia Miller",
+    "job_title": "Finance Specialist",
+    "hire_date": "2023-07-14",
+    "employment_type": "Contractor"
+  },
+  {
+    "employee_id": "E80056",
+    "name": "Ethan Bennett",
+    "pto_balance": 19,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 4
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 0
+      },
+      {
+        "type": "Parental Leave",
+        "days": 7
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Engineering",
+    "manager_name": "Daniel Sharma",
+    "job_title": "Recruiter",
+    "hire_date": "2018-07-15",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80057",
+    "name": "Amelia Patel",
+    "pto_balance": 25,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 4
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Seattle",
+    "department": "Legal",
+    "manager_name": "Priya Allen",
+    "job_title": "Recruiter",
+    "hire_date": "2021-02-09",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80058",
+    "name": "Noah Parker",
+    "pto_balance": 13,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 4
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 0
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "Marketing",
+    "manager_name": "Elijah Patel",
+    "job_title": "Finance Specialist",
+    "hire_date": "2020-06-12",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80059",
+    "name": "Ava Miller",
+    "pto_balance": 37,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 6
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Dublin",
+    "department": "Operations",
+    "manager_name": "Liam Allen",
+    "job_title": "Senior Analyst",
+    "hire_date": "2016-09-11",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80060",
+    "name": "Amelia Lopez",
+    "pto_balance": 17,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 3
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 6
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Marketing",
+    "manager_name": "Mason Patel",
+    "job_title": "People Operations Partner",
+    "hire_date": "2016-04-10",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80061",
+    "name": "Ava Young",
+    "pto_balance": 30,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 6
+      },
+      {
+        "type": "Personal Leave",
+        "days": 12
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "Finance",
+    "manager_name": "Emma Miller",
+    "job_title": "Senior Analyst",
+    "hire_date": "2020-03-25",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80062",
+    "name": "Emma Johnson",
+    "pto_balance": 27,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 4
+      },
+      {
+        "type": "Sick Leave",
+        "days": 6
+      },
+      {
+        "type": "Personal Leave",
+        "days": 12
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "On Leave",
+    "location": "Dublin",
+    "department": "Legal",
+    "manager_name": "Riya Bennett",
+    "job_title": "Software Engineer",
+    "hire_date": "2019-01-24",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80063",
+    "name": "Lucas Watson",
+    "pto_balance": 17,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Finance",
+    "manager_name": "Charlotte Mccall",
+    "job_title": "Support Lead",
+    "hire_date": "2019-02-28",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80064",
+    "name": "Benjamin Miller",
+    "pto_balance": 26,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Sales",
+    "manager_name": "Maya Clark",
+    "job_title": "Engineering Manager",
+    "hire_date": "2020-01-24",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80065",
+    "name": "Riya Mccall",
+    "pto_balance": 16,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 0
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "IT",
+    "manager_name": "Sophia Lewis",
+    "job_title": "Engineering Manager",
+    "hire_date": "2024-06-06",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80066",
+    "name": "Ava Lewis",
+    "pto_balance": 26,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "Operations",
+    "manager_name": "Aria Young",
+    "job_title": "Software Engineer",
+    "hire_date": "2017-02-11",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80067",
+    "name": "Michael Clark",
+    "pto_balance": 26,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 4
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 10
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Berlin",
+    "department": "Marketing",
+    "manager_name": "Priya Sharma",
+    "job_title": "Recruiter",
+    "hire_date": "2025-01-30",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80068",
+    "name": "Mason Nguyen",
+    "pto_balance": 14,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 7
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Berlin",
+    "department": "Finance",
+    "manager_name": "Priya Mccall",
+    "job_title": "Software Engineer",
+    "hire_date": "2016-02-23",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80069",
+    "name": "Noah Sharma",
+    "pto_balance": 33,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Dublin",
+    "department": "Legal",
+    "manager_name": "Charlotte Nguyen",
+    "job_title": "Senior Analyst",
+    "hire_date": "2025-05-24",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80070",
+    "name": "Lucas Miller",
+    "pto_balance": 32,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 9
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "Customer Support",
+    "manager_name": "Noah Allen",
+    "job_title": "Data Analyst",
+    "hire_date": "2020-04-03",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80071",
+    "name": "Riya Nguyen",
+    "pto_balance": 22,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 12
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Customer Support",
+    "manager_name": "Ava Watson",
+    "job_title": "Senior Analyst",
+    "hire_date": "2022-12-17",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80072",
+    "name": "Michael Parker",
+    "pto_balance": 13,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 12
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 0
+      },
+      {
+        "type": "Parental Leave",
+        "days": 0
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "Finance",
+    "manager_name": "Daniel Lewis",
+    "job_title": "Support Lead",
+    "hire_date": "2019-08-23",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80073",
+    "name": "Sophia Hall",
+    "pto_balance": 29,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 12
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Berlin",
+    "department": "Legal",
+    "manager_name": "Mason Cooper",
+    "job_title": "Senior Analyst",
+    "hire_date": "2025-05-18",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80074",
+    "name": "Sophia Cooper",
+    "pto_balance": 25,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 6
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "Sales",
+    "manager_name": "Liam Lopez",
+    "job_title": "People Operations Partner",
+    "hire_date": "2025-03-14",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80075",
+    "name": "Ethan Bennett",
+    "pto_balance": 12,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 7
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Engineering",
+    "manager_name": "Michael Hall",
+    "job_title": "Product Manager",
+    "hire_date": "2020-02-13",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80076",
+    "name": "Amelia Nguyen",
+    "pto_balance": 28,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 12
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Customer Support",
+    "manager_name": "Ava Rivera",
+    "job_title": "Engineering Manager",
+    "hire_date": "2023-09-13",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80077",
+    "name": "Maya Mccall",
+    "pto_balance": 21,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 9
+      },
+      {
+        "type": "Sick Leave",
+        "days": 0
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Bengaluru",
+    "department": "Marketing",
+    "manager_name": "Benjamin Mccall",
+    "job_title": "Data Analyst",
+    "hire_date": "2016-12-29",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80078",
+    "name": "Ava Hall",
+    "pto_balance": 10,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 0
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "San Francisco",
+    "department": "Engineering",
+    "manager_name": "Benjamin Harris",
+    "job_title": "HR Generalist",
+    "hire_date": "2016-04-03",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80079",
+    "name": "Noah Patel",
+    "pto_balance": 22,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 12
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "Customer Support",
+    "manager_name": "Ava Miller",
+    "job_title": "Senior Analyst",
+    "hire_date": "2019-04-16",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80080",
+    "name": "Maya Parker",
+    "pto_balance": 20,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 4
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 6
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "Marketing",
+    "manager_name": "Riya Sharma",
+    "job_title": "Recruiter",
+    "hire_date": "2022-05-22",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80081",
+    "name": "Daniel Bennett",
+    "pto_balance": 31,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "Customer Support",
+    "manager_name": "Michael Johnson",
+    "job_title": "People Operations Partner",
+    "hire_date": "2025-12-01",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80082",
+    "name": "Amelia Bennett",
+    "pto_balance": 21,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "IT",
+    "manager_name": "Olivia Singh",
+    "job_title": "Senior Analyst",
+    "hire_date": "2024-04-12",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80083",
+    "name": "Ethan Mccall",
+    "pto_balance": 21,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 0
+      },
+      {
+        "type": "Personal Leave",
+        "days": 4
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Bengaluru",
+    "department": "Finance",
+    "manager_name": "Ethan Clark",
+    "job_title": "HR Generalist",
+    "hire_date": "2020-12-05",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80084",
+    "name": "Charlotte Lewis",
+    "pto_balance": 31,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Sales",
+    "manager_name": "Benjamin Rivera",
+    "job_title": "Senior Analyst",
+    "hire_date": "2018-12-05",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80085",
+    "name": "Jennifer Miller",
+    "pto_balance": 15,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 0
+      },
+      {
+        "type": "Parental Leave",
+        "days": 0
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Legal",
+    "manager_name": "Liam Hall",
+    "job_title": "Product Manager",
+    "hire_date": "2017-02-05",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80086",
+    "name": "Liam Clark",
+    "pto_balance": 34,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 12
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 4
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "Marketing",
+    "manager_name": "Benjamin Rivera",
+    "job_title": "Product Manager",
+    "hire_date": "2024-05-15",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80087",
+    "name": "Aria Allen",
+    "pto_balance": 18,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 7
+      },
+      {
+        "type": "Parental Leave",
+        "days": 10
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "Legal",
+    "manager_name": "Daniel Mccall",
+    "job_title": "Senior Analyst",
+    "hire_date": "2016-10-16",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80088",
+    "name": "Mason Bennett",
+    "pto_balance": 17,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 2
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 0
+      },
+      {
+        "type": "Parental Leave",
+        "days": 7
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Seattle",
+    "department": "IT",
+    "manager_name": "Noah Singh",
+    "job_title": "People Operations Partner",
+    "hire_date": "2024-07-26",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80089",
+    "name": "Emma Singh",
+    "pto_balance": 25,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 4
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 12
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Bengaluru",
+    "department": "Customer Support",
+    "manager_name": "Lucas Johnson",
+    "job_title": "Support Lead",
+    "hire_date": "2018-03-26",
+    "employment_type": "Contractor"
+  },
+  {
+    "employee_id": "E80090",
+    "name": "Amelia Rivera",
+    "pto_balance": 27,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "Engineering",
+    "manager_name": "Liam Watson",
+    "job_title": "Engineering Manager",
+    "hire_date": "2024-12-27",
+    "employment_type": "Contractor"
+  },
+  {
+    "employee_id": "E80091",
+    "name": "Amelia Patel",
+    "pto_balance": 16,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 3
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "Marketing",
+    "manager_name": "Maya Parker",
+    "job_title": "Support Lead",
+    "hire_date": "2021-03-03",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80092",
+    "name": "Benjamin Young",
+    "pto_balance": 23,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Berlin",
+    "department": "Engineering",
+    "manager_name": "Jennifer Watson",
+    "job_title": "Product Manager",
+    "hire_date": "2022-03-07",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80093",
+    "name": "Michael Rivera",
+    "pto_balance": 27,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 6
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "London",
+    "department": "Marketing",
+    "manager_name": "Amelia Mccall",
+    "job_title": "Senior Analyst",
+    "hire_date": "2020-12-28",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80094",
+    "name": "Mason Bennett",
+    "pto_balance": 29,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 0
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "Engineering",
+    "manager_name": "Amelia Adams",
+    "job_title": "People Operations Partner",
+    "hire_date": "2018-01-16",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80095",
+    "name": "Riya Cooper",
+    "pto_balance": 28,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 4
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Sales",
+    "manager_name": "Mason Young",
+    "job_title": "Data Analyst",
+    "hire_date": "2024-09-13",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80096",
+    "name": "Charlotte Parker",
+    "pto_balance": 17,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 3
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 2
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "Legal",
+    "manager_name": "Noah Mccall",
+    "job_title": "Engineering Manager",
+    "hire_date": "2019-09-10",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80097",
+    "name": "Maya Parker",
+    "pto_balance": 20,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Dublin",
+    "department": "Operations",
+    "manager_name": "Priya Hall",
+    "job_title": "Recruiter",
+    "hire_date": "2022-06-25",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80098",
+    "name": "Priya Lewis",
+    "pto_balance": 29,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 8
+      },
+      {
+        "type": "Parental Leave",
+        "days": 10
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Finance",
+    "manager_name": "Ethan Sharma",
+    "job_title": "Senior Analyst",
+    "hire_date": "2023-07-11",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80099",
+    "name": "Ethan Hall",
+    "pto_balance": 34,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 12
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Bengaluru",
+    "department": "Marketing",
+    "manager_name": "Elijah Patel",
+    "job_title": "Data Analyst",
+    "hire_date": "2016-07-09",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80100",
+    "name": "Noah Adams",
+    "pto_balance": 32,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Sales",
+    "manager_name": "Elijah Watson",
+    "job_title": "Finance Specialist",
+    "hire_date": "2024-06-13",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80101",
+    "name": "Ava Cooper",
+    "pto_balance": 18,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 3
+      },
+      {
+        "type": "Sick Leave",
+        "days": 6
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Toronto",
+    "department": "Legal",
+    "manager_name": "Aria Hall",
+    "job_title": "Senior Analyst",
+    "hire_date": "2021-08-22",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80102",
+    "name": "Maya Johnson",
+    "pto_balance": 30,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 12
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 2
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "Legal",
+    "manager_name": "Ava Harris",
+    "job_title": "Product Manager",
+    "hire_date": "2017-01-25",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80103",
+    "name": "Emma Young",
+    "pto_balance": 23,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 0
+      },
+      {
+        "type": "Parental Leave",
+        "days": 6
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "Customer Support",
+    "manager_name": "Benjamin Adams",
+    "job_title": "People Operations Partner",
+    "hire_date": "2025-12-27",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80104",
+    "name": "Lucas Young",
+    "pto_balance": 18,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 2
+      },
+      {
+        "type": "Sick Leave",
+        "days": 0
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 7
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Operations",
+    "manager_name": "Priya Lewis",
+    "job_title": "Finance Specialist",
+    "hire_date": "2023-06-27",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80105",
+    "name": "Liam Lopez",
+    "pto_balance": 31,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "Customer Support",
+    "manager_name": "Mason Nguyen",
+    "job_title": "People Operations Partner",
+    "hire_date": "2024-06-12",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80106",
+    "name": "Jennifer Lopez",
+    "pto_balance": 20,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 0
+      },
+      {
+        "type": "Personal Leave",
+        "days": 2
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Finance",
+    "manager_name": "Noah Clark",
+    "job_title": "Product Manager",
+    "hire_date": "2024-03-31",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80107",
+    "name": "Ethan Lopez",
+    "pto_balance": 29,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 7
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "Operations",
+    "manager_name": "Daniel Johnson",
+    "job_title": "Software Engineer",
+    "hire_date": "2021-11-25",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80108",
+    "name": "Emma Cooper",
+    "pto_balance": 36,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 10
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Operations",
+    "manager_name": "Priya Harris",
+    "job_title": "Finance Specialist",
+    "hire_date": "2019-10-05",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80109",
+    "name": "Charlotte Allen",
+    "pto_balance": 28,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Operations",
+    "manager_name": "Elijah Clark",
+    "job_title": "Data Analyst",
+    "hire_date": "2023-08-19",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80110",
+    "name": "Charlotte Parker",
+    "pto_balance": 23,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 9
+      },
+      {
+        "type": "Sick Leave",
+        "days": 6
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 3
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Bengaluru",
+    "department": "IT",
+    "manager_name": "Michael Lopez",
+    "job_title": "Finance Specialist",
+    "hire_date": "2025-07-16",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80111",
+    "name": "Riya Singh",
+    "pto_balance": 31,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 8
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "IT",
+    "manager_name": "Daniel Lopez",
+    "job_title": "Finance Specialist",
+    "hire_date": "2020-06-13",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80112",
+    "name": "Noah Allen",
+    "pto_balance": 20,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 9
+      },
+      {
+        "type": "Sick Leave",
+        "days": 3
+      },
+      {
+        "type": "Personal Leave",
+        "days": 4
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Seattle",
+    "department": "Finance",
+    "manager_name": "Lucas Mccall",
+    "job_title": "Product Manager",
+    "hire_date": "2017-10-27",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80113",
+    "name": "Emma Harris",
+    "pto_balance": 24,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 2
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 12
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Sales",
+    "manager_name": "Ava Singh",
+    "job_title": "Data Analyst",
+    "hire_date": "2019-05-14",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80114",
+    "name": "Sophia Cooper",
+    "pto_balance": 26,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 12
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "Finance",
+    "manager_name": "Mason Singh",
+    "job_title": "Product Manager",
+    "hire_date": "2024-11-30",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80115",
+    "name": "Olivia Johnson",
+    "pto_balance": 23,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 3
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 4
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "IT",
+    "manager_name": "Ethan Lopez",
+    "job_title": "Recruiter",
+    "hire_date": "2020-06-04",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80116",
+    "name": "Mason Adams",
+    "pto_balance": 23,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 3
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "Customer Support",
+    "manager_name": "Riya Cooper",
+    "job_title": "HR Generalist",
+    "hire_date": "2023-02-08",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80117",
+    "name": "Sophia Cooper",
+    "pto_balance": 21,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 12
+      },
+      {
+        "type": "Personal Leave",
+        "days": 2
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Marketing",
+    "manager_name": "Charlotte Parker",
+    "job_title": "Engineering Manager",
+    "hire_date": "2020-04-01",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80118",
+    "name": "Priya Miller",
+    "pto_balance": 27,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 9
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 12
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "HR",
+    "manager_name": "Michael Watson",
+    "job_title": "HR Generalist",
+    "hire_date": "2017-04-06",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80119",
+    "name": "Sophia Patel",
+    "pto_balance": 27,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 12
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "Legal",
+    "manager_name": "Benjamin Bennett",
+    "job_title": "Senior Analyst",
+    "hire_date": "2025-08-13",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80120",
+    "name": "Liam Lopez",
+    "pto_balance": 25,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Bengaluru",
+    "department": "Legal",
+    "manager_name": "Daniel Miller",
+    "job_title": "Software Engineer",
+    "hire_date": "2016-10-14",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80121",
+    "name": "Priya Harris",
+    "pto_balance": 15,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 12
+      },
+      {
+        "type": "Personal Leave",
+        "days": 1
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "On Leave",
+    "location": "Bengaluru",
+    "department": "Sales",
+    "manager_name": "Priya Watson",
+    "job_title": "Recruiter",
+    "hire_date": "2018-04-25",
+    "employment_type": "Contractor"
+  },
+  {
+    "employee_id": "E80122",
+    "name": "Jennifer Mccall",
+    "pto_balance": 31,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 12
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Berlin",
+    "department": "Marketing",
+    "manager_name": "Jennifer Singh",
+    "job_title": "Product Manager",
+    "hire_date": "2024-07-04",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80123",
+    "name": "Daniel Young",
+    "pto_balance": 27,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 8
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Austin",
+    "department": "Legal",
+    "manager_name": "Riya Young",
+    "job_title": "Support Lead",
+    "hire_date": "2022-05-30",
+    "employment_type": "Contractor"
+  },
+  {
+    "employee_id": "E80124",
+    "name": "Jennifer Adams",
+    "pto_balance": 33,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 7
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Berlin",
+    "department": "Operations",
+    "manager_name": "Ava Johnson",
+    "job_title": "Engineering Manager",
+    "hire_date": "2024-08-05",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80125",
+    "name": "Jennifer Harris",
+    "pto_balance": 18,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 4
+      },
+      {
+        "type": "Parental Leave",
+        "days": 6
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Customer Support",
+    "manager_name": "Daniel Singh",
+    "job_title": "Senior Analyst",
+    "hire_date": "2021-02-17",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80126",
+    "name": "Riya Watson",
+    "pto_balance": 22,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 4
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "Marketing",
+    "manager_name": "Ava Mccall",
+    "job_title": "Senior Analyst",
+    "hire_date": "2023-03-31",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80127",
+    "name": "Mason Adams",
+    "pto_balance": 39,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 12
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Berlin",
+    "department": "Engineering",
+    "manager_name": "Aria Lewis",
+    "job_title": "HR Generalist",
+    "hire_date": "2018-06-17",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80128",
+    "name": "Jennifer Hall",
+    "pto_balance": 27,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 7
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Marketing",
+    "manager_name": "Mason Singh",
+    "job_title": "Engineering Manager",
+    "hire_date": "2024-08-12",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80129",
+    "name": "Maya Bennett",
+    "pto_balance": 21,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "Marketing",
+    "manager_name": "Mason Mccall",
+    "job_title": "Software Engineer",
+    "hire_date": "2024-12-02",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80130",
+    "name": "Maya Parker",
+    "pto_balance": 24,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 3
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 0
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "Legal",
+    "manager_name": "Lucas Rivera",
+    "job_title": "Software Engineer",
+    "hire_date": "2023-05-20",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80131",
+    "name": "Maya Johnson",
+    "pto_balance": 25,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 3
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 7
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Berlin",
+    "department": "Legal",
+    "manager_name": "Amelia Clark",
+    "job_title": "Data Analyst",
+    "hire_date": "2021-12-06",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80132",
+    "name": "Benjamin Watson",
+    "pto_balance": 17,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Sales",
+    "manager_name": "Mason Young",
+    "job_title": "Support Lead",
+    "hire_date": "2020-06-15",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80133",
+    "name": "Liam Cooper",
+    "pto_balance": 24,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 8
+      },
+      {
+        "type": "Parental Leave",
+        "days": 3
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Bengaluru",
+    "department": "Customer Support",
+    "manager_name": "Aria Nguyen",
+    "job_title": "Engineering Manager",
+    "hire_date": "2022-02-01",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80134",
+    "name": "Maya Clark",
+    "pto_balance": 26,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 7
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "IT",
+    "manager_name": "Olivia Mccall",
+    "job_title": "HR Generalist",
+    "hire_date": "2020-09-13",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80135",
+    "name": "Lucas Watson",
+    "pto_balance": 33,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 7
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "Customer Support",
+    "manager_name": "Ava Young",
+    "job_title": "Product Manager",
+    "hire_date": "2016-06-13",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80136",
+    "name": "Sophia Johnson",
+    "pto_balance": 17,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 4
+      },
+      {
+        "type": "Parental Leave",
+        "days": 3
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Engineering",
+    "manager_name": "Daniel Harris",
+    "job_title": "Engineering Manager",
+    "hire_date": "2020-08-26",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80137",
+    "name": "Charlotte Lewis",
+    "pto_balance": 28,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 10
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "IT",
+    "manager_name": "Noah Allen",
+    "job_title": "Recruiter",
+    "hire_date": "2019-07-15",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80138",
+    "name": "Olivia Young",
+    "pto_balance": 18,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "On Leave",
+    "location": "Seattle",
+    "department": "Marketing",
+    "manager_name": "Olivia Sharma",
+    "job_title": "Data Analyst",
+    "hire_date": "2022-12-28",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80139",
+    "name": "Olivia Young",
+    "pto_balance": 27,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "London",
+    "department": "Marketing",
+    "manager_name": "Charlotte Patel",
+    "job_title": "Engineering Manager",
+    "hire_date": "2025-07-04",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80140",
+    "name": "Aria Nguyen",
+    "pto_balance": 31,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Customer Support",
+    "manager_name": "Lucas Singh",
+    "job_title": "People Operations Partner",
+    "hire_date": "2022-06-06",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80141",
+    "name": "Elijah Clark",
+    "pto_balance": 22,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "London",
+    "department": "Engineering",
+    "manager_name": "Emma Rivera",
+    "job_title": "Finance Specialist",
+    "hire_date": "2016-11-30",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80142",
+    "name": "Priya Patel",
+    "pto_balance": 17,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 2
+      },
+      {
+        "type": "Parental Leave",
+        "days": 6
+      }
+    ],
+    "employment_status": "On Leave",
+    "location": "Berlin",
+    "department": "Sales",
+    "manager_name": "Michael Sharma",
+    "job_title": "Product Manager",
+    "hire_date": "2018-09-15",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80143",
+    "name": "Benjamin Lewis",
+    "pto_balance": 24,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 10
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "IT",
+    "manager_name": "Michael Sharma",
+    "job_title": "Engineering Manager",
+    "hire_date": "2019-01-09",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80144",
+    "name": "Noah Allen",
+    "pto_balance": 27,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 0
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Legal",
+    "manager_name": "Noah Harris",
+    "job_title": "Recruiter",
+    "hire_date": "2018-08-04",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80145",
+    "name": "Mason Hall",
+    "pto_balance": 20,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "On Leave",
+    "location": "Singapore",
+    "department": "Operations",
+    "manager_name": "Ava Singh",
+    "job_title": "Support Lead",
+    "hire_date": "2023-03-05",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80146",
+    "name": "Michael Allen",
+    "pto_balance": 29,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 0
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Port Danielberg",
+    "department": "Legal",
+    "manager_name": "Olivia Watson",
+    "job_title": "Support Lead",
+    "hire_date": "2019-12-04",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80147",
+    "name": "Liam Johnson",
+    "pto_balance": 21,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 9
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Marketing",
+    "manager_name": "Ava Nguyen",
+    "job_title": "Finance Specialist",
+    "hire_date": "2019-04-03",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80148",
+    "name": "Jennifer Young",
+    "pto_balance": 15,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 0
+      },
+      {
+        "type": "Personal Leave",
+        "days": 2
+      },
+      {
+        "type": "Parental Leave",
+        "days": 7
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "IT",
+    "manager_name": "Elijah Hall",
+    "job_title": "Data Analyst",
+    "hire_date": "2017-02-06",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80149",
+    "name": "Amelia Cooper",
+    "pto_balance": 38,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 12
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "HR",
+    "manager_name": "Olivia Young",
+    "job_title": "People Operations Partner",
+    "hire_date": "2021-05-28",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80150",
+    "name": "Amelia Miller",
+    "pto_balance": 28,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Customer Support",
+    "manager_name": "Maya Lewis",
+    "job_title": "Engineering Manager",
+    "hire_date": "2017-06-13",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80151",
+    "name": "Ava Miller",
+    "pto_balance": 18,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 4
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "IT",
+    "manager_name": "Aria Cooper",
+    "job_title": "Senior Analyst",
+    "hire_date": "2016-03-31",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80152",
+    "name": "Aria Lopez",
+    "pto_balance": 15,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 1
+      },
+      {
+        "type": "Parental Leave",
+        "days": 3
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Engineering",
+    "manager_name": "Elijah Lewis",
+    "job_title": "Senior Analyst",
+    "hire_date": "2017-09-26",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80153",
+    "name": "Ava Johnson",
+    "pto_balance": 35,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "IT",
+    "manager_name": "Michael Bennett",
+    "job_title": "Engineering Manager",
+    "hire_date": "2025-01-13",
+    "employment_type": "Contractor"
+  },
+  {
+    "employee_id": "E80154",
+    "name": "Ava Rivera",
+    "pto_balance": 33,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "Marketing",
+    "manager_name": "Noah Rivera",
+    "job_title": "People Operations Partner",
+    "hire_date": "2025-08-01",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80155",
+    "name": "Sophia Parker",
+    "pto_balance": 15,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 2
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 8
+      },
+      {
+        "type": "Parental Leave",
+        "days": 0
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "Customer Support",
+    "manager_name": "Lucas Hall",
+    "job_title": "HR Generalist",
+    "hire_date": "2016-09-21",
+    "employment_type": "Contractor"
+  },
+  {
+    "employee_id": "E80156",
+    "name": "Elijah Parker",
+    "pto_balance": 15,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 8
+      },
+      {
+        "type": "Parental Leave",
+        "days": 3
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Bengaluru",
+    "department": "HR",
+    "manager_name": "Ava Cooper",
+    "job_title": "Data Analyst",
+    "hire_date": "2024-08-04",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80157",
+    "name": "Benjamin Young",
+    "pto_balance": 30,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 6
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "Operations",
+    "manager_name": "Aria Cooper",
+    "job_title": "Finance Specialist",
+    "hire_date": "2017-09-05",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80158",
+    "name": "Riya Hall",
+    "pto_balance": 21,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 0
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "Operations",
+    "manager_name": "Priya Singh",
+    "job_title": "Recruiter",
+    "hire_date": "2018-05-07",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80159",
+    "name": "Daniel Harris",
+    "pto_balance": 21,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 7
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "Marketing",
+    "manager_name": "Ethan Nguyen",
+    "job_title": "HR Generalist",
+    "hire_date": "2018-10-30",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80160",
+    "name": "Sophia Parker",
+    "pto_balance": 19,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 4
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "IT",
+    "manager_name": "Priya Cooper",
+    "job_title": "Data Analyst",
+    "hire_date": "2016-11-18",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80161",
+    "name": "Priya Harris",
+    "pto_balance": 22,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 9
+      },
+      {
+        "type": "Sick Leave",
+        "days": 0
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "Sales",
+    "manager_name": "Liam Lopez",
+    "job_title": "People Operations Partner",
+    "hire_date": "2019-10-03",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80162",
+    "name": "Noah Clark",
+    "pto_balance": 34,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 12
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 8
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Berlin",
+    "department": "HR",
+    "manager_name": "Elijah Watson",
+    "job_title": "Engineering Manager",
+    "hire_date": "2017-06-25",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80163",
+    "name": "Ava Watson",
+    "pto_balance": 31,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "HR",
+    "manager_name": "Charlotte Clark",
+    "job_title": "Engineering Manager",
+    "hire_date": "2020-04-07",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80164",
+    "name": "Aria Nguyen",
+    "pto_balance": 12,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 2
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Marketing",
+    "manager_name": "Ethan Lopez",
+    "job_title": "Support Lead",
+    "hire_date": "2018-08-17",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80165",
+    "name": "Aria Allen",
+    "pto_balance": 16,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 4
+      },
+      {
+        "type": "Parental Leave",
+        "days": 0
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "Customer Support",
+    "manager_name": "Riya Sharma",
+    "job_title": "Engineering Manager",
+    "hire_date": "2020-10-02",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80166",
+    "name": "Amelia Sharma",
+    "pto_balance": 30,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 12
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Toronto",
+    "department": "Sales",
+    "manager_name": "Sophia Cooper",
+    "job_title": "Finance Specialist",
+    "hire_date": "2016-11-28",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80167",
+    "name": "Liam Singh",
+    "pto_balance": 34,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 12
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "HR",
+    "manager_name": "Charlotte Adams",
+    "job_title": "Support Lead",
+    "hire_date": "2022-02-02",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80168",
+    "name": "Ava Adams",
+    "pto_balance": 22,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 7
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "Operations",
+    "manager_name": "Lucas Lopez",
+    "job_title": "Support Lead",
+    "hire_date": "2025-01-12",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80169",
+    "name": "Priya Bennett",
+    "pto_balance": 31,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 12
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 12
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Berlin",
+    "department": "Operations",
+    "manager_name": "Noah Lewis",
+    "job_title": "Engineering Manager",
+    "hire_date": "2018-12-24",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80170",
+    "name": "Maya Cooper",
+    "pto_balance": 22,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 2
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 2
+      },
+      {
+        "type": "Parental Leave",
+        "days": 7
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "Marketing",
+    "manager_name": "Daniel Johnson",
+    "job_title": "People Operations Partner",
+    "hire_date": "2025-08-24",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80171",
+    "name": "Liam Nguyen",
+    "pto_balance": 11,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "On Leave",
+    "location": "San Francisco",
+    "department": "Sales",
+    "manager_name": "Lucas Harris",
+    "job_title": "Recruiter",
+    "hire_date": "2017-06-06",
+    "employment_type": "Contractor"
+  },
+  {
+    "employee_id": "E80172",
+    "name": "Emma Johnson",
+    "pto_balance": 30,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Customer Support",
+    "manager_name": "Maya Adams",
+    "job_title": "Product Manager",
+    "hire_date": "2022-09-11",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80173",
+    "name": "Jennifer Singh",
+    "pto_balance": 35,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "Engineering",
+    "manager_name": "Maya Nguyen",
+    "job_title": "HR Generalist",
+    "hire_date": "2023-10-20",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80174",
+    "name": "Elijah Rivera",
+    "pto_balance": 24,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 3
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 7
+      },
+      {
+        "type": "Parental Leave",
+        "days": 7
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Bengaluru",
+    "department": "Engineering",
+    "manager_name": "Emma Lewis",
+    "job_title": "Engineering Manager",
+    "hire_date": "2019-11-04",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80175",
+    "name": "Riya Watson",
+    "pto_balance": 16,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 6
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Customer Support",
+    "manager_name": "Olivia Young",
+    "job_title": "Software Engineer",
+    "hire_date": "2023-12-31",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80176",
+    "name": "Charlotte Adams",
+    "pto_balance": 19,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 0
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 10
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "IT",
+    "manager_name": "Noah Rivera",
+    "job_title": "Recruiter",
+    "hire_date": "2017-10-18",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80177",
+    "name": "Michael Singh",
+    "pto_balance": 30,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Marketing",
+    "manager_name": "Ethan Singh",
+    "job_title": "HR Generalist",
+    "hire_date": "2025-06-01",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80178",
+    "name": "Amelia Young",
+    "pto_balance": 8,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 3
+      },
+      {
+        "type": "Personal Leave",
+        "days": 1
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Legal",
+    "manager_name": "Noah Young",
+    "job_title": "Product Manager",
+    "hire_date": "2022-07-08",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80179",
+    "name": "Daniel Mccall",
+    "pto_balance": 28,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "HR",
+    "manager_name": "Ava Adams",
+    "job_title": "Product Manager",
+    "hire_date": "2025-08-13",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80180",
+    "name": "Amelia Singh",
+    "pto_balance": 20,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 4
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "HR",
+    "manager_name": "Ethan Harris",
+    "job_title": "Support Lead",
+    "hire_date": "2022-07-20",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80181",
+    "name": "Priya Allen",
+    "pto_balance": 35,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 12
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Finance",
+    "manager_name": "Lucas Singh",
+    "job_title": "Support Lead",
+    "hire_date": "2018-05-20",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80182",
+    "name": "Lucas Sharma",
+    "pto_balance": 31,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 9
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 0
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "Sales",
+    "manager_name": "Emma Johnson",
+    "job_title": "HR Generalist",
+    "hire_date": "2016-09-09",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80183",
+    "name": "Amelia Rivera",
+    "pto_balance": 25,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 7
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "Operations",
+    "manager_name": "Daniel Cooper",
+    "job_title": "Support Lead",
+    "hire_date": "2023-01-12",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80184",
+    "name": "Olivia Watson",
+    "pto_balance": 21,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 3
+      },
+      {
+        "type": "Personal Leave",
+        "days": 8
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "London",
+    "department": "Marketing",
+    "manager_name": "Ava Clark",
+    "job_title": "Software Engineer",
+    "hire_date": "2022-12-13",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80185",
+    "name": "Maya Mccall",
+    "pto_balance": 31,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 2
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "HR",
+    "manager_name": "Amelia Harris",
+    "job_title": "HR Generalist",
+    "hire_date": "2022-04-20",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80186",
+    "name": "Sophia Mccall",
+    "pto_balance": 26,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 3
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 10
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "Operations",
+    "manager_name": "Olivia Clark",
+    "job_title": "People Operations Partner",
+    "hire_date": "2020-05-19",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80187",
+    "name": "Priya Hall",
+    "pto_balance": 36,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 12
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Singapore",
+    "department": "Marketing",
+    "manager_name": "Ethan Allen",
+    "job_title": "Engineering Manager",
+    "hire_date": "2022-01-26",
+    "employment_type": "Contractor"
+  },
+  {
+    "employee_id": "E80188",
+    "name": "Emma Watson",
+    "pto_balance": 33,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 7
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "Engineering",
+    "manager_name": "Daniel Bennett",
+    "job_title": "Engineering Manager",
+    "hire_date": "2023-02-04",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80189",
+    "name": "Mason Singh",
+    "pto_balance": 19,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "Operations",
+    "manager_name": "Daniel Johnson",
+    "job_title": "Recruiter",
+    "hire_date": "2025-01-19",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80190",
+    "name": "Jennifer Johnson",
+    "pto_balance": 27,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Berlin",
+    "department": "Customer Support",
+    "manager_name": "Mason Patel",
+    "job_title": "Support Lead",
+    "hire_date": "2019-05-13",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80191",
+    "name": "Ava Allen",
+    "pto_balance": 19,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 0
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 0
+      },
+      {
+        "type": "Parental Leave",
+        "days": 10
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "HR",
+    "manager_name": "Daniel Clark",
+    "job_title": "Software Engineer",
+    "hire_date": "2020-07-13",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80192",
+    "name": "Olivia Adams",
+    "pto_balance": 21,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 3
+      },
+      {
+        "type": "Sick Leave",
+        "days": 3
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Seattle",
+    "department": "Sales",
+    "manager_name": "Charlotte Young",
+    "job_title": "Support Lead",
+    "hire_date": "2022-07-05",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80193",
+    "name": "Ethan Johnson",
+    "pto_balance": 35,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 12
+      },
+      {
+        "type": "Sick Leave",
+        "days": 12
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Bengaluru",
+    "department": "Finance",
+    "manager_name": "Charlotte Bennett",
+    "job_title": "Finance Specialist",
+    "hire_date": "2018-02-16",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80194",
+    "name": "Michael Sharma",
+    "pto_balance": 37,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 12
+      },
+      {
+        "type": "Personal Leave",
+        "days": 12
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "Operations",
+    "manager_name": "Sophia Harris",
+    "job_title": "Engineering Manager",
+    "hire_date": "2020-07-31",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80195",
+    "name": "Emma Parker",
+    "pto_balance": 21,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 8
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "Customer Support",
+    "manager_name": "Amelia Bennett",
+    "job_title": "Finance Specialist",
+    "hire_date": "2017-09-22",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80196",
+    "name": "Emma Hall",
+    "pto_balance": 29,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 12
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "On Leave",
+    "location": "Dublin",
+    "department": "Operations",
+    "manager_name": "Noah Nguyen",
+    "job_title": "Product Manager",
+    "hire_date": "2020-03-31",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80197",
+    "name": "Olivia Johnson",
+    "pto_balance": 23,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 12
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 1
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Dublin",
+    "department": "Marketing",
+    "manager_name": "Charlotte Miller",
+    "job_title": "Software Engineer",
+    "hire_date": "2022-03-05",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80198",
+    "name": "Ethan Harris",
+    "pto_balance": 27,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Dublin",
+    "department": "Engineering",
+    "manager_name": "Maya Hall",
+    "job_title": "Recruiter",
+    "hire_date": "2023-11-02",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80199",
+    "name": "Ava Johnson",
+    "pto_balance": 29,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 3
+      },
+      {
+        "type": "Personal Leave",
+        "days": 12
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "On Leave",
+    "location": "London",
+    "department": "Marketing",
+    "manager_name": "Sophia Nguyen",
+    "job_title": "HR Generalist",
+    "hire_date": "2022-12-29",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80200",
+    "name": "Lucas Harris",
+    "pto_balance": 22,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 3
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "HR",
+    "manager_name": "Mason Watson",
+    "job_title": "Finance Specialist",
+    "hire_date": "2018-01-08",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80201",
+    "name": "Aria Young",
+    "pto_balance": 32,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 1
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 11
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Marketing",
+    "manager_name": "Mason Patel",
+    "job_title": "Support Lead",
+    "hire_date": "2016-09-01",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80202",
+    "name": "Daniel Cooper",
+    "pto_balance": 20,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 8
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "Operations",
+    "manager_name": "Jennifer Sharma",
+    "job_title": "Data Analyst",
+    "hire_date": "2023-11-29",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80203",
+    "name": "Jennifer Young",
+    "pto_balance": 23,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 0
+      }
+    ],
+    "employment_status": "On Leave",
+    "location": "Toronto",
+    "department": "HR",
+    "manager_name": "Olivia Johnson",
+    "job_title": "Senior Analyst",
+    "hire_date": "2017-07-31",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80204",
+    "name": "Benjamin Lewis",
+    "pto_balance": 15,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 4
+      },
+      {
+        "type": "Sick Leave",
+        "days": 0
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Berlin",
+    "department": "Customer Support",
+    "manager_name": "Lucas Singh",
+    "job_title": "Recruiter",
+    "hire_date": "2024-03-06",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80205",
+    "name": "Ethan Watson",
+    "pto_balance": 29,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "IT",
+    "manager_name": "Noah Nguyen",
+    "job_title": "Data Analyst",
+    "hire_date": "2024-08-05",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80206",
+    "name": "Maya Allen",
+    "pto_balance": 13,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 1
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 1
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Port Danielberg",
+    "department": "Marketing",
+    "manager_name": "Mason Adams",
+    "job_title": "Recruiter",
+    "hire_date": "2021-05-18",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80207",
+    "name": "Olivia Hall",
+    "pto_balance": 21,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 4
+      },
+      {
+        "type": "Sick Leave",
+        "days": 11
+      },
+      {
+        "type": "Personal Leave",
+        "days": 5
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "San Francisco",
+    "department": "HR",
+    "manager_name": "Lucas Young",
+    "job_title": "Data Analyst",
+    "hire_date": "2018-07-28",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80208",
+    "name": "Lucas Nguyen",
+    "pto_balance": 12,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 2
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Berlin",
+    "department": "Legal",
+    "manager_name": "Ava Allen",
+    "job_title": "Data Analyst",
+    "hire_date": "2023-01-26",
+    "employment_type": "Part-time"
+  },
+  {
+    "employee_id": "E80209",
+    "name": "Daniel Lopez",
+    "pto_balance": 35,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 12
+      },
+      {
+        "type": "Sick Leave",
+        "days": 10
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 3
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Finance",
+    "manager_name": "Charlotte Watson",
+    "job_title": "People Operations Partner",
+    "hire_date": "2023-11-17",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80210",
+    "name": "Ethan Parker",
+    "pto_balance": 35,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 12
+      },
+      {
+        "type": "Sick Leave",
+        "days": 9
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Austin",
+    "department": "IT",
+    "manager_name": "Charlotte Miller",
+    "job_title": "Data Analyst",
+    "hire_date": "2016-02-24",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80211",
+    "name": "Maya Sharma",
+    "pto_balance": 25,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 4
+      },
+      {
+        "type": "Personal Leave",
+        "days": 3
+      },
+      {
+        "type": "Parental Leave",
+        "days": 12
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "Legal",
+    "manager_name": "Benjamin Bennett",
+    "job_title": "Engineering Manager",
+    "hire_date": "2023-06-01",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80212",
+    "name": "Riya Miller",
+    "pto_balance": 23,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 11
+      },
+      {
+        "type": "Sick Leave",
+        "days": 2
+      },
+      {
+        "type": "Personal Leave",
+        "days": 1
+      },
+      {
+        "type": "Parental Leave",
+        "days": 9
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Bengaluru",
+    "department": "HR",
+    "manager_name": "Aria Hall",
+    "job_title": "Senior Analyst",
+    "hire_date": "2018-06-01",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80213",
+    "name": "Amelia Young",
+    "pto_balance": 30,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 12
+      },
+      {
+        "type": "Personal Leave",
+        "days": 9
+      },
+      {
+        "type": "Parental Leave",
+        "days": 1
+      }
+    ],
+    "employment_status": "Active",
+    "location": "London",
+    "department": "Finance",
+    "manager_name": "Jennifer Sharma",
+    "job_title": "Recruiter",
+    "hire_date": "2021-07-26",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80214",
+    "name": "Aria Allen",
+    "pto_balance": 34,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 10
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 7
+      },
+      {
+        "type": "Parental Leave",
+        "days": 12
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "Singapore",
+    "department": "Sales",
+    "manager_name": "Aria Nguyen",
+    "job_title": "Software Engineer",
+    "hire_date": "2019-06-12",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80215",
+    "name": "Priya Patel",
+    "pto_balance": 26,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 9
+      },
+      {
+        "type": "Sick Leave",
+        "days": 7
+      },
+      {
+        "type": "Personal Leave",
+        "days": 6
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Resigned",
+    "location": "San Francisco",
+    "department": "Engineering",
+    "manager_name": "Emma Parker",
+    "job_title": "Senior Analyst",
+    "hire_date": "2016-08-04",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80216",
+    "name": "Noah Adams",
+    "pto_balance": 14,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 5
+      },
+      {
+        "type": "Sick Leave",
+        "days": 6
+      },
+      {
+        "type": "Personal Leave",
+        "days": 1
+      },
+      {
+        "type": "Parental Leave",
+        "days": 2
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Sales",
+    "manager_name": "Priya Lopez",
+    "job_title": "Engineering Manager",
+    "hire_date": "2016-04-07",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80217",
+    "name": "Elijah Adams",
+    "pto_balance": 22,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 8
+      },
+      {
+        "type": "Sick Leave",
+        "days": 0
+      },
+      {
+        "type": "Personal Leave",
+        "days": 10
+      },
+      {
+        "type": "Parental Leave",
+        "days": 4
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Toronto",
+    "department": "Engineering",
+    "manager_name": "Michael Sharma",
+    "job_title": "Recruiter",
+    "hire_date": "2017-11-05",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80218",
+    "name": "Priya Hall",
+    "pto_balance": 28,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 7
+      },
+      {
+        "type": "Sick Leave",
+        "days": 5
+      },
+      {
+        "type": "Personal Leave",
+        "days": 11
+      },
+      {
+        "type": "Parental Leave",
+        "days": 5
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Singapore",
+    "department": "Finance",
+    "manager_name": "Sophia Young",
+    "job_title": "Engineering Manager",
+    "hire_date": "2019-06-22",
+    "employment_type": "Full-time"
+  },
+  {
+    "employee_id": "E80219",
+    "name": "Daniel Clark",
+    "pto_balance": 28,
+    "pto_details": [
+      {
+        "type": "Annual Leave",
+        "days": 6
+      },
+      {
+        "type": "Sick Leave",
+        "days": 6
+      },
+      {
+        "type": "Personal Leave",
+        "days": 8
+      },
+      {
+        "type": "Parental Leave",
+        "days": 8
+      }
+    ],
+    "employment_status": "Active",
+    "location": "Berlin",
+    "department": "Engineering",
+    "manager_name": "Priya Watson",
+    "job_title": "People Operations Partner",
+    "hire_date": "2024-10-28",
+    "employment_type": "Full-time"
+  }
+]

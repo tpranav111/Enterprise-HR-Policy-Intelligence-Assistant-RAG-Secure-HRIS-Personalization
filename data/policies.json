@@ -1,0 +1,962 @@
+[
+  {
+    "id": 5000,
+    "title": "PTO / Leave Program",
+    "category": "PTO / Leave",
+    "description": "PTO / Leave coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Requests must be submitted through the HR portal with supporting documentation.",
+    "effective_year": 2020,
+    "active": true
+  },
+  {
+    "id": 5001,
+    "title": "Sick Leave Framework",
+    "category": "Sick Leave",
+    "description": "Sick Leave coverage is available under documented eligibility criteria. The company reimburses approved expenses within two payroll cycles. People managers must document exceptions and retain records for audit readiness.",
+    "effective_year": 2020,
+    "active": false
+  },
+  {
+    "id": 5002,
+    "title": "Parental Leave Standard",
+    "category": "Parental Leave",
+    "description": "Parental Leave coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Eligible employees receive manager-reviewed approval before benefit activation.",
+    "effective_year": 2019,
+    "active": true
+  },
+  {
+    "id": 5003,
+    "title": "Bereavement Leave Protocol",
+    "category": "Bereavement Leave",
+    "description": "Bereavement Leave coverage is available under documented eligibility criteria. People managers must document exceptions and retain records for audit readiness. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5004,
+    "title": "Holidays Framework",
+    "category": "Holidays",
+    "description": "Holidays coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. Eligible employees receive manager-reviewed approval before benefit activation.",
+    "effective_year": 2026,
+    "active": true
+  },
+  {
+    "id": 5005,
+    "title": "Remote Work Program",
+    "category": "Remote Work",
+    "description": "Remote Work coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. Requests must be submitted through the HR portal with supporting documentation.",
+    "effective_year": 2021,
+    "active": false
+  },
+  {
+    "id": 5006,
+    "title": "Travel Reimbursement Program",
+    "category": "Travel Reimbursement",
+    "description": "Travel Reimbursement coverage is available under documented eligibility criteria. The company reimburses approved expenses within two payroll cycles. People managers must document exceptions and retain records for audit readiness.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5007,
+    "title": "Health Benefits Program",
+    "category": "Health Benefits",
+    "description": "Health Benefits coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. Eligible employees receive manager-reviewed approval before benefit activation.",
+    "effective_year": 2020,
+    "active": false
+  },
+  {
+    "id": 5008,
+    "title": "Dental / Vision Framework",
+    "category": "Dental / Vision",
+    "description": "Dental / Vision coverage is available under documented eligibility criteria. The company reimburses approved expenses within two payroll cycles. People managers must document exceptions and retain records for audit readiness.",
+    "effective_year": 2026,
+    "active": true
+  },
+  {
+    "id": 5009,
+    "title": "Performance Review Protocol",
+    "category": "Performance Review",
+    "description": "Performance Review coverage is available under documented eligibility criteria. Regional labor regulations may supersede this policy when legally required. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2020,
+    "active": false
+  },
+  {
+    "id": 5010,
+    "title": "Promotion Standard",
+    "category": "Promotion",
+    "description": "Promotion coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. The company reimburses approved expenses within two payroll cycles.",
+    "effective_year": 2020,
+    "active": true
+  },
+  {
+    "id": 5011,
+    "title": "Expense Policy Policy",
+    "category": "Expense Policy",
+    "description": "Expense Policy coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5012,
+    "title": "Code of Conduct Standard",
+    "category": "Code of Conduct",
+    "description": "Code of Conduct coverage is available under documented eligibility criteria. Regional labor regulations may supersede this policy when legally required. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2024,
+    "active": true
+  },
+  {
+    "id": 5013,
+    "title": "Data Security Protocol",
+    "category": "Data Security",
+    "description": "Data Security coverage is available under documented eligibility criteria. The company reimburses approved expenses within two payroll cycles. Requests must be submitted through the HR portal with supporting documentation.",
+    "effective_year": 2023,
+    "active": false
+  },
+  {
+    "id": 5014,
+    "title": "Equipment / Laptop Policy Policy",
+    "category": "Equipment / Laptop Policy",
+    "description": "Equipment / Laptop Policy coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2022,
+    "active": true
+  },
+  {
+    "id": 5015,
+    "title": "Attendance Guidelines",
+    "category": "Attendance",
+    "description": "Attendance coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Eligible employees receive manager-reviewed approval before benefit activation.",
+    "effective_year": 2024,
+    "active": true
+  },
+  {
+    "id": 5016,
+    "title": "Overtime Policy",
+    "category": "Overtime",
+    "description": "Overtime coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. The company reimburses approved expenses within two payroll cycles.",
+    "effective_year": 2024,
+    "active": true
+  },
+  {
+    "id": 5017,
+    "title": "Flexible Work Framework",
+    "category": "Flexible Work",
+    "description": "Flexible Work coverage is available under documented eligibility criteria. Regional labor regulations may supersede this policy when legally required. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5018,
+    "title": "Learning & Development Policy",
+    "category": "Learning & Development",
+    "description": "Learning & Development coverage is available under documented eligibility criteria. Employees should coordinate with their team lead to ensure coverage continuity. Requests must be submitted through the HR portal with supporting documentation.",
+    "effective_year": 2026,
+    "active": true
+  },
+  {
+    "id": 5019,
+    "title": "Relocation Protocol",
+    "category": "Relocation",
+    "description": "Relocation coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. People managers must document exceptions and retain records for audit readiness.",
+    "effective_year": 2023,
+    "active": true
+  },
+  {
+    "id": 5020,
+    "title": "Immigration / Visa Support Program",
+    "category": "Immigration / Visa Support",
+    "description": "Immigration / Visa Support coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Requests must be submitted through the HR portal with supporting documentation.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5021,
+    "title": "Wellness Benefits Guidelines",
+    "category": "Wellness Benefits",
+    "description": "Wellness Benefits coverage is available under documented eligibility criteria. Eligible employees receive manager-reviewed approval before benefit activation. The company reimburses approved expenses within two payroll cycles.",
+    "effective_year": 2026,
+    "active": true
+  },
+  {
+    "id": 5022,
+    "title": "Sabbatical Protocol",
+    "category": "Sabbatical",
+    "description": "Sabbatical coverage is available under documented eligibility criteria. People managers must document exceptions and retain records for audit readiness. The company reimburses approved expenses within two payroll cycles.",
+    "effective_year": 2021,
+    "active": false
+  },
+  {
+    "id": 5023,
+    "title": "Harassment / Ethics Policy",
+    "category": "Harassment / Ethics",
+    "description": "Harassment / Ethics coverage is available under documented eligibility criteria. Employees should coordinate with their team lead to ensure coverage continuity. Appeals can be filed with HR Operations within ten business days.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5024,
+    "title": "PTO / Leave Guidelines",
+    "category": "PTO / Leave",
+    "description": "PTO / Leave coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. Regional labor regulations may supersede this policy when legally required.",
+    "effective_year": 2019,
+    "active": false
+  },
+  {
+    "id": 5025,
+    "title": "Sick Leave Standard",
+    "category": "Sick Leave",
+    "description": "Sick Leave coverage is available under documented eligibility criteria. Employees should coordinate with their team lead to ensure coverage continuity. Eligible employees receive manager-reviewed approval before benefit activation.",
+    "effective_year": 2020,
+    "active": false
+  },
+  {
+    "id": 5026,
+    "title": "Parental Leave Standard",
+    "category": "Parental Leave",
+    "description": "Parental Leave coverage is available under documented eligibility criteria. The company reimburses approved expenses within two payroll cycles. Appeals can be filed with HR Operations within ten business days.",
+    "effective_year": 2023,
+    "active": false
+  },
+  {
+    "id": 5027,
+    "title": "Bereavement Leave Standard",
+    "category": "Bereavement Leave",
+    "description": "Bereavement Leave coverage is available under documented eligibility criteria. Eligible employees receive manager-reviewed approval before benefit activation. Regional labor regulations may supersede this policy when legally required.",
+    "effective_year": 2022,
+    "active": true
+  },
+  {
+    "id": 5028,
+    "title": "Holidays Guidelines",
+    "category": "Holidays",
+    "description": "Holidays coverage is available under documented eligibility criteria. The company reimburses approved expenses within two payroll cycles. Regional labor regulations may supersede this policy when legally required.",
+    "effective_year": 2026,
+    "active": true
+  },
+  {
+    "id": 5029,
+    "title": "Remote Work Standard",
+    "category": "Remote Work",
+    "description": "Remote Work coverage is available under documented eligibility criteria. The company reimburses approved expenses within two payroll cycles. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2023,
+    "active": true
+  },
+  {
+    "id": 5030,
+    "title": "Travel Reimbursement Framework",
+    "category": "Travel Reimbursement",
+    "description": "Travel Reimbursement coverage is available under documented eligibility criteria. Requests must be submitted through the HR portal with supporting documentation. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2020,
+    "active": false
+  },
+  {
+    "id": 5031,
+    "title": "Health Benefits Framework",
+    "category": "Health Benefits",
+    "description": "Health Benefits coverage is available under documented eligibility criteria. People managers must document exceptions and retain records for audit readiness. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2021,
+    "active": false
+  },
+  {
+    "id": 5032,
+    "title": "Dental / Vision Policy",
+    "category": "Dental / Vision",
+    "description": "Dental / Vision coverage is available under documented eligibility criteria. Regional labor regulations may supersede this policy when legally required. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5033,
+    "title": "Performance Review Guidelines",
+    "category": "Performance Review",
+    "description": "Performance Review coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. The company reimburses approved expenses within two payroll cycles.",
+    "effective_year": 2026,
+    "active": true
+  },
+  {
+    "id": 5034,
+    "title": "Promotion Guidelines",
+    "category": "Promotion",
+    "description": "Promotion coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Eligible employees receive manager-reviewed approval before benefit activation.",
+    "effective_year": 2024,
+    "active": true
+  },
+  {
+    "id": 5035,
+    "title": "Expense Policy Guidelines",
+    "category": "Expense Policy",
+    "description": "Expense Policy coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. The company reimburses approved expenses within two payroll cycles.",
+    "effective_year": 2020,
+    "active": false
+  },
+  {
+    "id": 5036,
+    "title": "Code of Conduct Guidelines",
+    "category": "Code of Conduct",
+    "description": "Code of Conduct coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Appeals can be filed with HR Operations within ten business days.",
+    "effective_year": 2019,
+    "active": false
+  },
+  {
+    "id": 5037,
+    "title": "Data Security Standard",
+    "category": "Data Security",
+    "description": "Data Security coverage is available under documented eligibility criteria. Requests must be submitted through the HR portal with supporting documentation. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2026,
+    "active": true
+  },
+  {
+    "id": 5038,
+    "title": "Equipment / Laptop Policy Policy",
+    "category": "Equipment / Laptop Policy",
+    "description": "Equipment / Laptop Policy coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. The company reimburses approved expenses within two payroll cycles.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5039,
+    "title": "Attendance Program",
+    "category": "Attendance",
+    "description": "Attendance coverage is available under documented eligibility criteria. People managers must document exceptions and retain records for audit readiness. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2020,
+    "active": false
+  },
+  {
+    "id": 5040,
+    "title": "Overtime Protocol",
+    "category": "Overtime",
+    "description": "Overtime coverage is available under documented eligibility criteria. The company reimburses approved expenses within two payroll cycles. Eligible employees receive manager-reviewed approval before benefit activation.",
+    "effective_year": 2019,
+    "active": false
+  },
+  {
+    "id": 5041,
+    "title": "Flexible Work Protocol",
+    "category": "Flexible Work",
+    "description": "Flexible Work coverage is available under documented eligibility criteria. Regional labor regulations may supersede this policy when legally required. The company reimburses approved expenses within two payroll cycles.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5042,
+    "title": "Learning & Development Framework",
+    "category": "Learning & Development",
+    "description": "Learning & Development coverage is available under documented eligibility criteria. Employees should coordinate with their team lead to ensure coverage continuity. Requests must be submitted through the HR portal with supporting documentation.",
+    "effective_year": 2022,
+    "active": true
+  },
+  {
+    "id": 5043,
+    "title": "Relocation Standard",
+    "category": "Relocation",
+    "description": "Relocation coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5044,
+    "title": "Immigration / Visa Support Guidelines",
+    "category": "Immigration / Visa Support",
+    "description": "Immigration / Visa Support coverage is available under documented eligibility criteria. Employees should coordinate with their team lead to ensure coverage continuity. The company reimburses approved expenses within two payroll cycles.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5045,
+    "title": "Wellness Benefits Framework",
+    "category": "Wellness Benefits",
+    "description": "Wellness Benefits coverage is available under documented eligibility criteria. Eligible employees receive manager-reviewed approval before benefit activation. The company reimburses approved expenses within two payroll cycles.",
+    "effective_year": 2019,
+    "active": false
+  },
+  {
+    "id": 5046,
+    "title": "Sabbatical Policy",
+    "category": "Sabbatical",
+    "description": "Sabbatical coverage is available under documented eligibility criteria. Employees should coordinate with their team lead to ensure coverage continuity. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2022,
+    "active": true
+  },
+  {
+    "id": 5047,
+    "title": "Harassment / Ethics Guidelines",
+    "category": "Harassment / Ethics",
+    "description": "Harassment / Ethics coverage is available under documented eligibility criteria. Requests must be submitted through the HR portal with supporting documentation. People managers must document exceptions and retain records for audit readiness.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5048,
+    "title": "PTO / Leave Program",
+    "category": "PTO / Leave",
+    "description": "PTO / Leave coverage is available under documented eligibility criteria. Employees should coordinate with their team lead to ensure coverage continuity. Appeals can be filed with HR Operations within ten business days.",
+    "effective_year": 2019,
+    "active": false
+  },
+  {
+    "id": 5049,
+    "title": "Sick Leave Protocol",
+    "category": "Sick Leave",
+    "description": "Sick Leave coverage is available under documented eligibility criteria. Employees should coordinate with their team lead to ensure coverage continuity. Requests must be submitted through the HR portal with supporting documentation.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5050,
+    "title": "Parental Leave Guidelines",
+    "category": "Parental Leave",
+    "description": "Parental Leave coverage is available under documented eligibility criteria. Eligible employees receive manager-reviewed approval before benefit activation. Regional labor regulations may supersede this policy when legally required.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5051,
+    "title": "Bereavement Leave Policy",
+    "category": "Bereavement Leave",
+    "description": "Bereavement Leave coverage is available under documented eligibility criteria. Requests must be submitted through the HR portal with supporting documentation. Eligible employees receive manager-reviewed approval before benefit activation.",
+    "effective_year": 2019,
+    "active": true
+  },
+  {
+    "id": 5052,
+    "title": "Holidays Guidelines",
+    "category": "Holidays",
+    "description": "Holidays coverage is available under documented eligibility criteria. The company reimburses approved expenses within two payroll cycles. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2020,
+    "active": false
+  },
+  {
+    "id": 5053,
+    "title": "Remote Work Guidelines",
+    "category": "Remote Work",
+    "description": "Remote Work coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Eligible employees receive manager-reviewed approval before benefit activation.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5054,
+    "title": "Travel Reimbursement Framework",
+    "category": "Travel Reimbursement",
+    "description": "Travel Reimbursement coverage is available under documented eligibility criteria. Regional labor regulations may supersede this policy when legally required. Appeals can be filed with HR Operations within ten business days.",
+    "effective_year": 2020,
+    "active": false
+  },
+  {
+    "id": 5055,
+    "title": "Health Benefits Program",
+    "category": "Health Benefits",
+    "description": "Health Benefits coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Appeals can be filed with HR Operations within ten business days.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5056,
+    "title": "Dental / Vision Standard",
+    "category": "Dental / Vision",
+    "description": "Dental / Vision coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5057,
+    "title": "Performance Review Guidelines",
+    "category": "Performance Review",
+    "description": "Performance Review coverage is available under documented eligibility criteria. Eligible employees receive manager-reviewed approval before benefit activation. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2024,
+    "active": true
+  },
+  {
+    "id": 5058,
+    "title": "Promotion Standard",
+    "category": "Promotion",
+    "description": "Promotion coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. Requests must be submitted through the HR portal with supporting documentation.",
+    "effective_year": 2020,
+    "active": true
+  },
+  {
+    "id": 5059,
+    "title": "Expense Policy Guidelines",
+    "category": "Expense Policy",
+    "description": "Expense Policy coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Regional labor regulations may supersede this policy when legally required.",
+    "effective_year": 2024,
+    "active": true
+  },
+  {
+    "id": 5060,
+    "title": "Code of Conduct Framework",
+    "category": "Code of Conduct",
+    "description": "Code of Conduct coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. Eligible employees receive manager-reviewed approval before benefit activation.",
+    "effective_year": 2023,
+    "active": true
+  },
+  {
+    "id": 5061,
+    "title": "Data Security Guidelines",
+    "category": "Data Security",
+    "description": "Data Security coverage is available under documented eligibility criteria. Requests must be submitted through the HR portal with supporting documentation. Appeals can be filed with HR Operations within ten business days.",
+    "effective_year": 2023,
+    "active": false
+  },
+  {
+    "id": 5062,
+    "title": "Equipment / Laptop Policy Protocol",
+    "category": "Equipment / Laptop Policy",
+    "description": "Equipment / Laptop Policy coverage is available under documented eligibility criteria. Requests must be submitted through the HR portal with supporting documentation. Appeals can be filed with HR Operations within ten business days.",
+    "effective_year": 2020,
+    "active": false
+  },
+  {
+    "id": 5063,
+    "title": "Attendance Protocol",
+    "category": "Attendance",
+    "description": "Attendance coverage is available under documented eligibility criteria. Regional labor regulations may supersede this policy when legally required. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2023,
+    "active": false
+  },
+  {
+    "id": 5064,
+    "title": "Overtime Program",
+    "category": "Overtime",
+    "description": "Overtime coverage is available under documented eligibility criteria. Eligible employees receive manager-reviewed approval before benefit activation. The company reimburses approved expenses within two payroll cycles.",
+    "effective_year": 2023,
+    "active": false
+  },
+  {
+    "id": 5065,
+    "title": "Flexible Work Program",
+    "category": "Flexible Work",
+    "description": "Flexible Work coverage is available under documented eligibility criteria. Eligible employees receive manager-reviewed approval before benefit activation. Regional labor regulations may supersede this policy when legally required.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5066,
+    "title": "Learning & Development Program",
+    "category": "Learning & Development",
+    "description": "Learning & Development coverage is available under documented eligibility criteria. Requests must be submitted through the HR portal with supporting documentation. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2021,
+    "active": false
+  },
+  {
+    "id": 5067,
+    "title": "Relocation Framework",
+    "category": "Relocation",
+    "description": "Relocation coverage is available under documented eligibility criteria. Eligible employees receive manager-reviewed approval before benefit activation. The company reimburses approved expenses within two payroll cycles.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5068,
+    "title": "Immigration / Visa Support Protocol",
+    "category": "Immigration / Visa Support",
+    "description": "Immigration / Visa Support coverage is available under documented eligibility criteria. Requests must be submitted through the HR portal with supporting documentation. Eligible employees receive manager-reviewed approval before benefit activation.",
+    "effective_year": 2020,
+    "active": false
+  },
+  {
+    "id": 5069,
+    "title": "Wellness Benefits Framework",
+    "category": "Wellness Benefits",
+    "description": "Wellness Benefits coverage is available under documented eligibility criteria. Requests must be submitted through the HR portal with supporting documentation. People managers must document exceptions and retain records for audit readiness.",
+    "effective_year": 2024,
+    "active": true
+  },
+  {
+    "id": 5070,
+    "title": "Sabbatical Program",
+    "category": "Sabbatical",
+    "description": "Sabbatical coverage is available under documented eligibility criteria. Eligible employees receive manager-reviewed approval before benefit activation. Regional labor regulations may supersede this policy when legally required.",
+    "effective_year": 2021,
+    "active": true
+  },
+  {
+    "id": 5071,
+    "title": "Harassment / Ethics Protocol",
+    "category": "Harassment / Ethics",
+    "description": "Harassment / Ethics coverage is available under documented eligibility criteria. The company reimburses approved expenses within two payroll cycles. Regional labor regulations may supersede this policy when legally required.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5072,
+    "title": "PTO / Leave Framework",
+    "category": "PTO / Leave",
+    "description": "PTO / Leave coverage is available under documented eligibility criteria. Requests must be submitted through the HR portal with supporting documentation. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5073,
+    "title": "Sick Leave Standard",
+    "category": "Sick Leave",
+    "description": "Sick Leave coverage is available under documented eligibility criteria. People managers must document exceptions and retain records for audit readiness. Eligible employees receive manager-reviewed approval before benefit activation.",
+    "effective_year": 2021,
+    "active": false
+  },
+  {
+    "id": 5074,
+    "title": "Parental Leave Program",
+    "category": "Parental Leave",
+    "description": "Parental Leave coverage is available under documented eligibility criteria. People managers must document exceptions and retain records for audit readiness. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2021,
+    "active": false
+  },
+  {
+    "id": 5075,
+    "title": "Bereavement Leave Protocol",
+    "category": "Bereavement Leave",
+    "description": "Bereavement Leave coverage is available under documented eligibility criteria. The company reimburses approved expenses within two payroll cycles. People managers must document exceptions and retain records for audit readiness.",
+    "effective_year": 2023,
+    "active": true
+  },
+  {
+    "id": 5076,
+    "title": "Holidays Standard",
+    "category": "Holidays",
+    "description": "Holidays coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2019,
+    "active": false
+  },
+  {
+    "id": 5077,
+    "title": "Remote Work Program",
+    "category": "Remote Work",
+    "description": "Remote Work coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Eligible employees receive manager-reviewed approval before benefit activation.",
+    "effective_year": 2024,
+    "active": true
+  },
+  {
+    "id": 5078,
+    "title": "Travel Reimbursement Program",
+    "category": "Travel Reimbursement",
+    "description": "Travel Reimbursement coverage is available under documented eligibility criteria. The company reimburses approved expenses within two payroll cycles. Appeals can be filed with HR Operations within ten business days.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5079,
+    "title": "Health Benefits Protocol",
+    "category": "Health Benefits",
+    "description": "Health Benefits coverage is available under documented eligibility criteria. People managers must document exceptions and retain records for audit readiness. Regional labor regulations may supersede this policy when legally required.",
+    "effective_year": 2024,
+    "active": true
+  },
+  {
+    "id": 5080,
+    "title": "Dental / Vision Program",
+    "category": "Dental / Vision",
+    "description": "Dental / Vision coverage is available under documented eligibility criteria. Requests must be submitted through the HR portal with supporting documentation. Appeals can be filed with HR Operations within ten business days.",
+    "effective_year": 2019,
+    "active": true
+  },
+  {
+    "id": 5081,
+    "title": "Performance Review Policy",
+    "category": "Performance Review",
+    "description": "Performance Review coverage is available under documented eligibility criteria. Regional labor regulations may supersede this policy when legally required. People managers must document exceptions and retain records for audit readiness.",
+    "effective_year": 2019,
+    "active": true
+  },
+  {
+    "id": 5082,
+    "title": "Promotion Framework",
+    "category": "Promotion",
+    "description": "Promotion coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Appeals can be filed with HR Operations within ten business days.",
+    "effective_year": 2020,
+    "active": false
+  },
+  {
+    "id": 5083,
+    "title": "Expense Policy Guidelines",
+    "category": "Expense Policy",
+    "description": "Expense Policy coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Regional labor regulations may supersede this policy when legally required.",
+    "effective_year": 2019,
+    "active": false
+  },
+  {
+    "id": 5084,
+    "title": "Code of Conduct Guidelines",
+    "category": "Code of Conduct",
+    "description": "Code of Conduct coverage is available under documented eligibility criteria. Regional labor regulations may supersede this policy when legally required. The company reimburses approved expenses within two payroll cycles.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5085,
+    "title": "Data Security Protocol",
+    "category": "Data Security",
+    "description": "Data Security coverage is available under documented eligibility criteria. People managers must document exceptions and retain records for audit readiness. Regional labor regulations may supersede this policy when legally required.",
+    "effective_year": 2023,
+    "active": false
+  },
+  {
+    "id": 5086,
+    "title": "Equipment / Laptop Policy Protocol",
+    "category": "Equipment / Laptop Policy",
+    "description": "Equipment / Laptop Policy coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. Requests must be submitted through the HR portal with supporting documentation.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5087,
+    "title": "Attendance Policy",
+    "category": "Attendance",
+    "description": "Attendance coverage is available under documented eligibility criteria. Requests must be submitted through the HR portal with supporting documentation. Appeals can be filed with HR Operations within ten business days.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5088,
+    "title": "Overtime Framework",
+    "category": "Overtime",
+    "description": "Overtime coverage is available under documented eligibility criteria. Eligible employees receive manager-reviewed approval before benefit activation. Appeals can be filed with HR Operations within ten business days.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5089,
+    "title": "Flexible Work Framework",
+    "category": "Flexible Work",
+    "description": "Flexible Work coverage is available under documented eligibility criteria. Regional labor regulations may supersede this policy when legally required. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2023,
+    "active": true
+  },
+  {
+    "id": 5090,
+    "title": "Learning & Development Policy",
+    "category": "Learning & Development",
+    "description": "Learning & Development coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2026,
+    "active": true
+  },
+  {
+    "id": 5091,
+    "title": "Relocation Program",
+    "category": "Relocation",
+    "description": "Relocation coverage is available under documented eligibility criteria. Regional labor regulations may supersede this policy when legally required. The company reimburses approved expenses within two payroll cycles.",
+    "effective_year": 2021,
+    "active": false
+  },
+  {
+    "id": 5092,
+    "title": "Immigration / Visa Support Standard",
+    "category": "Immigration / Visa Support",
+    "description": "Immigration / Visa Support coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Requests must be submitted through the HR portal with supporting documentation.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5093,
+    "title": "Wellness Benefits Policy",
+    "category": "Wellness Benefits",
+    "description": "Wellness Benefits coverage is available under documented eligibility criteria. The company reimburses approved expenses within two payroll cycles. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2019,
+    "active": true
+  },
+  {
+    "id": 5094,
+    "title": "Sabbatical Protocol",
+    "category": "Sabbatical",
+    "description": "Sabbatical coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. People managers must document exceptions and retain records for audit readiness.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5095,
+    "title": "Harassment / Ethics Policy",
+    "category": "Harassment / Ethics",
+    "description": "Harassment / Ethics coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Requests must be submitted through the HR portal with supporting documentation.",
+    "effective_year": 2026,
+    "active": true
+  },
+  {
+    "id": 5096,
+    "title": "PTO / Leave Guidelines",
+    "category": "PTO / Leave",
+    "description": "PTO / Leave coverage is available under documented eligibility criteria. People managers must document exceptions and retain records for audit readiness. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2019,
+    "active": false
+  },
+  {
+    "id": 5097,
+    "title": "Sick Leave Protocol",
+    "category": "Sick Leave",
+    "description": "Sick Leave coverage is available under documented eligibility criteria. Employees should coordinate with their team lead to ensure coverage continuity. Eligible employees receive manager-reviewed approval before benefit activation.",
+    "effective_year": 2021,
+    "active": false
+  },
+  {
+    "id": 5098,
+    "title": "Parental Leave Guidelines",
+    "category": "Parental Leave",
+    "description": "Parental Leave coverage is available under documented eligibility criteria. Employees should coordinate with their team lead to ensure coverage continuity. Requests must be submitted through the HR portal with supporting documentation.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5099,
+    "title": "Bereavement Leave Protocol",
+    "category": "Bereavement Leave",
+    "description": "Bereavement Leave coverage is available under documented eligibility criteria. Regional labor regulations may supersede this policy when legally required. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2026,
+    "active": true
+  },
+  {
+    "id": 5100,
+    "title": "Holidays Framework",
+    "category": "Holidays",
+    "description": "Holidays coverage is available under documented eligibility criteria. Employees should coordinate with their team lead to ensure coverage continuity. Requests must be submitted through the HR portal with supporting documentation.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5101,
+    "title": "Remote Work Policy",
+    "category": "Remote Work",
+    "description": "Remote Work coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2026,
+    "active": true
+  },
+  {
+    "id": 5102,
+    "title": "Travel Reimbursement Framework",
+    "category": "Travel Reimbursement",
+    "description": "Travel Reimbursement coverage is available under documented eligibility criteria. Employees should coordinate with their team lead to ensure coverage continuity. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2023,
+    "active": false
+  },
+  {
+    "id": 5103,
+    "title": "Health Benefits Protocol",
+    "category": "Health Benefits",
+    "description": "Health Benefits coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2023,
+    "active": false
+  },
+  {
+    "id": 5104,
+    "title": "Dental / Vision Framework",
+    "category": "Dental / Vision",
+    "description": "Dental / Vision coverage is available under documented eligibility criteria. The company reimburses approved expenses within two payroll cycles. Requests must be submitted through the HR portal with supporting documentation.",
+    "effective_year": 2023,
+    "active": false
+  },
+  {
+    "id": 5105,
+    "title": "Performance Review Protocol",
+    "category": "Performance Review",
+    "description": "Performance Review coverage is available under documented eligibility criteria. Requests must be submitted through the HR portal with supporting documentation. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2021,
+    "active": true
+  },
+  {
+    "id": 5106,
+    "title": "Promotion Program",
+    "category": "Promotion",
+    "description": "Promotion coverage is available under documented eligibility criteria. Employees should coordinate with their team lead to ensure coverage continuity. People managers must document exceptions and retain records for audit readiness.",
+    "effective_year": 2020,
+    "active": false
+  },
+  {
+    "id": 5107,
+    "title": "Expense Policy Policy",
+    "category": "Expense Policy",
+    "description": "Expense Policy coverage is available under documented eligibility criteria. People managers must document exceptions and retain records for audit readiness. Eligible employees receive manager-reviewed approval before benefit activation.",
+    "effective_year": 2019,
+    "active": true
+  },
+  {
+    "id": 5108,
+    "title": "Code of Conduct Policy",
+    "category": "Code of Conduct",
+    "description": "Code of Conduct coverage is available under documented eligibility criteria. Eligible employees receive manager-reviewed approval before benefit activation. Regional labor regulations may supersede this policy when legally required.",
+    "effective_year": 2025,
+    "active": true
+  },
+  {
+    "id": 5109,
+    "title": "Data Security Policy",
+    "category": "Data Security",
+    "description": "Data Security coverage is available under documented eligibility criteria. Part-time employees receive prorated eligibility based on contracted weekly hours. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2023,
+    "active": false
+  },
+  {
+    "id": 5110,
+    "title": "Equipment / Laptop Policy Policy",
+    "category": "Equipment / Laptop Policy",
+    "description": "Equipment / Laptop Policy coverage is available under documented eligibility criteria. Eligible employees receive manager-reviewed approval before benefit activation. People managers must document exceptions and retain records for audit readiness.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5111,
+    "title": "Attendance Protocol",
+    "category": "Attendance",
+    "description": "Attendance coverage is available under documented eligibility criteria. People managers must document exceptions and retain records for audit readiness. Requests must be submitted through the HR portal with supporting documentation.",
+    "effective_year": 2024,
+    "active": true
+  },
+  {
+    "id": 5112,
+    "title": "Overtime Standard",
+    "category": "Overtime",
+    "description": "Overtime coverage is available under documented eligibility criteria. Eligible employees receive manager-reviewed approval before benefit activation. People managers must document exceptions and retain records for audit readiness.",
+    "effective_year": 2026,
+    "active": true
+  },
+  {
+    "id": 5113,
+    "title": "Flexible Work Policy",
+    "category": "Flexible Work",
+    "description": "Flexible Work coverage is available under documented eligibility criteria. Requests must be submitted through the HR portal with supporting documentation. Employees should coordinate with their team lead to ensure coverage continuity.",
+    "effective_year": 2019,
+    "active": true
+  },
+  {
+    "id": 5114,
+    "title": "Learning & Development Policy",
+    "category": "Learning & Development",
+    "description": "Learning & Development coverage is available under documented eligibility criteria. Regional labor regulations may supersede this policy when legally required. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2021,
+    "active": true
+  },
+  {
+    "id": 5115,
+    "title": "Relocation Program",
+    "category": "Relocation",
+    "description": "Relocation coverage is available under documented eligibility criteria. Regional labor regulations may supersede this policy when legally required. People managers must document exceptions and retain records for audit readiness.",
+    "effective_year": 2026,
+    "active": true
+  },
+  {
+    "id": 5116,
+    "title": "Immigration / Visa Support Policy",
+    "category": "Immigration / Visa Support",
+    "description": "Immigration / Visa Support coverage is available under documented eligibility criteria. Appeals can be filed with HR Operations within ten business days. The company reimburses approved expenses within two payroll cycles.",
+    "effective_year": 2023,
+    "active": false
+  },
+  {
+    "id": 5117,
+    "title": "Wellness Benefits Guidelines",
+    "category": "Wellness Benefits",
+    "description": "Wellness Benefits coverage is available under documented eligibility criteria. Eligible employees receive manager-reviewed approval before benefit activation. Regional labor regulations may supersede this policy when legally required.",
+    "effective_year": 2026,
+    "active": true
+  },
+  {
+    "id": 5118,
+    "title": "Sabbatical Protocol",
+    "category": "Sabbatical",
+    "description": "Sabbatical coverage is available under documented eligibility criteria. Eligible employees receive manager-reviewed approval before benefit activation. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2022,
+    "active": false
+  },
+  {
+    "id": 5119,
+    "title": "Harassment / Ethics Framework",
+    "category": "Harassment / Ethics",
+    "description": "Harassment / Ethics coverage is available under documented eligibility criteria. Requests must be submitted through the HR portal with supporting documentation. Part-time employees receive prorated eligibility based on contracted weekly hours.",
+    "effective_year": 2022,
+    "active": false
+  }
+]

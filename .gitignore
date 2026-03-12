@@ -1,0 +1,43 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment and config (can contain secrets/tokens)
+.env
+.env.*
+!.env.example
+*.local
+*.secret
+
+# Secrets / keys
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Logs and runtime artifacts
+logs/
+*.log
+
+# Local vector index / generated artifacts
+vector_store/
+artifacts/
+
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
